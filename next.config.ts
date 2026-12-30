@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Prerendered to ./out and served by Cloudflare static assets; /api/* lives in worker/.
+  output: "export",
   experimental: {
     optimizePackageImports: ["@chakra-ui/react"],
   },

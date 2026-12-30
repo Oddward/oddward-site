@@ -29,8 +29,12 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deploy on Cloudflare
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The site is a static export served by a Cloudflare Worker. The contact form posts to `/api/send`, handled in `worker/index.ts`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `npm run preview` builds and serves it locally, including the contact form (emails are simulated).
+- `npm run deploy` builds and publishes it.
+- `npx wrangler deploy -c worker/redirect/wrangler.jsonc` publishes the `oddward.space` to `www` redirect, a separate Worker that rarely changes.
+
+`npm run dev` runs only the pages, so the contact form fails there.

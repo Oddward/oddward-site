@@ -33,6 +33,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.oddward.space"),
   title: "Oddward digital creative space",
   description: "Find design projects, dev projects, profiles, writing and more by Mugtaba G, a.k.a. Oddward.",
   keywords: ["design", "development", "writing", "portfolio", "mugtaba", "oddward", "garoot", "oddward space", "oddward g", "mugtaba g", "web design", "web development", "sudanese developer", "sudanese designer"],

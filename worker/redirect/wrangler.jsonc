@@ -1,0 +1,9 @@
+{
+	"$schema": "../../node_modules/wrangler/config-schema.json",
+	"name": "oddward-redirect",
+	"account_id": "5d1dce4d9371c8be9498d3aa37af4ada",
+	"compatibility_date": "2026-12-01",
+	"main": "index.ts",
+	"workers_dev": false,
+	"routes": [{ "pattern": "oddward.space", "custom_domain": true }]
+}

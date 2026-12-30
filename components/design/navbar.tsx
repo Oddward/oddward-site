@@ -55,6 +55,7 @@ export const Navbar: React.FC = ({...props}) => {
             name: formData.get('name'),
             email: formData.get('email'),
             message: formData.get('message'),
+            website: formData.get('website'),
         };
 
         try {
@@ -162,6 +163,8 @@ export const Navbar: React.FC = ({...props}) => {
                                 </Link>
                             ))}
                         </HStack>
+                        {/* Spam trap: hidden from people, bots fill it in */}
+                        <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ display: 'none' }} />
                         <Fieldset.Content color={'fg.muted'}>
                             {/* <Text color={'fg.muted'}> */}
                             <Field>
